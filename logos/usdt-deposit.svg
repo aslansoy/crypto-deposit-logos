@@ -1,0 +1,37 @@
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="usdtGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#26a17b;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#50af95;stop-opacity:1" />
+    </linearGradient>
+    <filter id="shadow">
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+  
+  <!-- Dış çember (glow efekti) -->
+  <circle cx="100" cy="100" r="95" fill="url(#usdtGradient)" opacity="0.2"/>
+  
+  <!-- Ana çember -->
+  <circle cx="100" cy="100" r="85" fill="url(#usdtGradient)" filter="url(#shadow)"/>
+  
+  <!-- İç beyaz daire -->
+  <circle cx="100" cy="100" r="70" fill="white"/>
+  
+  <!-- USDT yazısı -->
+  <text x="100" y="90" font-size="32" font-weight="bold" text-anchor="middle" fill="#26a17b" font-family="Arial, sans-serif">USDT</text>
+  
+  <!-- Tether sembolü -->
+  <text x="100" y="125" font-size="45" font-weight="bold" text-anchor="middle" fill="#26a17b" font-family="Arial, sans-serif">₮</text>
+  
+  <!-- Deposit ok göstergesi -->
+  <g transform="translate(100, 165)">
+    <circle r="18" fill="#10b981"/>
+    <path d="M 0,-8 L -6,-2 L -3,-2 L -3,6 L 3,6 L 3,-2 L 6,-2 Z" fill="white"/>
+  </g>
+  
+  <!-- Dekoratif çizgiler -->
+  <line x1="100" y1="65" x2="100" y2="75" stroke="#26a17b" stroke-width="2" opacity="0.3"/>
+  <line x1="70" y1="100" x2="60" y2="100" stroke="#26a17b" stroke-width="2" opacity="0.3"/>
+  <line x1="130" y1="100" x2="140" y2="100" stroke="#26a17b" stroke-width="2" opacity="0.3"/>
+</svg>

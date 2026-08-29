@@ -1,0 +1,37 @@
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="ethGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#627eea;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#8a92b2;stop-opacity:1" />
+    </linearGradient>
+    <filter id="shadow">
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+  
+  <!-- Dış çember (glow efekti) -->
+  <circle cx="100" cy="100" r="95" fill="url(#ethGradient)" opacity="0.2"/>
+  
+  <!-- Ana çember -->
+  <circle cx="100" cy="100" r="85" fill="url(#ethGradient)" filter="url(#shadow)"/>
+  
+  <!-- Ethereum elmas sembolü -->
+  <g transform="translate(100, 85)">
+    <!-- Üst piramit -->
+    <polygon points="0,-35 -25,0 0,12 25,0" fill="white" opacity="0.9"/>
+    <polygon points="0,-35 25,0 0,12" fill="white" opacity="0.7"/>
+    
+    <!-- Alt piramit -->
+    <polygon points="0,15 -25,5 0,45 25,5" fill="white" opacity="0.6"/>
+    <polygon points="0,15 25,5 0,45" fill="white" opacity="0.4"/>
+  </g>
+  
+  <!-- Deposit ok göstergesi -->
+  <g transform="translate(100, 165)">
+    <circle r="18" fill="#10b981"/>
+    <path d="M 0,-8 L -6,-2 L -3,-2 L -3,6 L 3,6 L 3,-2 L 6,-2 Z" fill="white"/>
+  </g>
+  
+  <!-- Dekoratif halkalar -->
+  <circle cx="100" cy="100" r="90" fill="none" stroke="#627eea" stroke-width="1" opacity="0.3"/>
+</svg>

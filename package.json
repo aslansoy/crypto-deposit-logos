@@ -1,0 +1,32 @@
+{
+  "name": "crypto-deposit-logos",
+  "version": "1.0.0",
+  "description": "Kripto para yatırma yöntemleri için profesyonel logo tasarımları",
+  "main": "index.js",
+  "scripts": {
+    "demo": "open demo/index.html"
+  },
+  "keywords": [
+    "crypto",
+    "bitcoin",
+    "ethereum",
+    "usdt",
+    "logo",
+    "svg",
+    "react",
+    "typescript",
+    "deposit",
+    "payment"
+  ],
+  "author": "aslansoy",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/aslansoy/crypto-deposit-logos.git"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.0",
+    "react": "^18.2.0",
+    "typescript": "^5.0.0"
+  }
+}

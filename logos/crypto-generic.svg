@@ -1,0 +1,50 @@
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="genericGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#6366f1;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#8b5cf6;stop-opacity:1" />
+    </linearGradient>
+    <filter id="shadow">
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+  
+  <!-- Dış çember -->
+  <circle cx="100" cy="100" r="95" fill="url(#genericGradient)" opacity="0.2"/>
+  
+  <!-- Ana çember -->
+  <circle cx="100" cy="100" r="85" fill="url(#genericGradient)" filter="url(#shadow)"/>
+  
+  <!-- Blockchain küpleri -->
+  <g transform="translate(100, 90)">
+    <!-- Sol küp -->
+    <g transform="translate(-30, 0)">
+      <path d="M 0,-15 L 12,-8 L 0,-1 L -12,-8 Z" fill="white" opacity="0.9"/>
+      <path d="M 12,-8 L 12,8 L 0,15 L 0,-1 Z" fill="white" opacity="0.7"/>
+      <path d="M -12,-8 L -12,8 L 0,15 L 0,-1 Z" fill="white" opacity="0.5"/>
+    </g>
+    
+    <!-- Orta küp -->
+    <g transform="translate(0, 0)">
+      <path d="M 0,-15 L 12,-8 L 0,-1 L -12,-8 Z" fill="white" opacity="1"/>
+      <path d="M 12,-8 L 12,8 L 0,15 L 0,-1 Z" fill="white" opacity="0.8"/>
+      <path d="M -12,-8 L -12,8 L 0,15 L 0,-1 Z" fill="white" opacity="0.6"/>
+    </g>
+    
+    <!-- Sağ küp -->
+    <g transform="translate(30, 0)">
+      <path d="M 0,-15 L 12,-8 L 0,-1 L -12,-8 Z" fill="white" opacity="0.9"/>
+      <path d="M 12,-8 L 12,8 L 0,15 L 0,-1 Z" fill="white" opacity="0.7"/>
+      <path d="M -12,-8 L -12,8 L 0,15 L 0,-1 Z" fill="white" opacity="0.5"/>
+    </g>
+  </g>
+  
+  <!-- Kripto yazısı -->
+  <text x="100" y="130" font-size="20" font-weight="bold" text-anchor="middle" fill="white" font-family="Arial, sans-serif">CRYPTO</text>
+  
+  <!-- Deposit ok göstergesi -->
+  <g transform="translate(100, 165)">
+    <circle r="18" fill="#10b981"/>
+    <path d="M 0,-8 L -6,-2 L -3,-2 L -3,6 L 3,6 L 3,-2 L 6,-2 Z" fill="white"/>
+  </g>
+</svg>
