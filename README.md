@@ -5,6 +5,7 @@ Kripto para yatırma yöntemleri için profesyonel, modern ve kullanıma hazır 
 ## 🎨 İçerik
 
 - ✅ Bitcoin (BTC) logosu
+- ✅ Bitcoin (BTC) logosu için kullanıma hazır JPEG (`logos/bitcoin-deposit.jpg`, 1200×1200, beyaz arka plan)
 - ✅ Ethereum (ETH) logosu
 - ✅ Tether (USDT) logosu
 - ✅ Genel kripto para logosu
@@ -20,6 +21,11 @@ Kripto para yatırma yöntemleri için profesyonel, modern ve kullanıma hazır 
 <img src="logos/bitcoin-deposit.svg" alt="Bitcoin Deposit" width="200">
 ```
 
+### JPEG (kullanıma hazır)
+```html
+<img src="logos/bitcoin-deposit.jpg" alt="Bitcoin Deposit" width="200">
+```
+
 ### React Component
 ```tsx
 import { CryptoDepositLogo } from './components/CryptoDepositLogo';
@@ -33,6 +39,7 @@ import { CryptoDepositLogo } from './components/CryptoDepositLogo';
 crypto-deposit-logos/
 ├── logos/              # SVG logo dosyaları
 │   ├── bitcoin-deposit.svg
+│   ├── bitcoin-deposit.jpg   # Kullanıma hazır JPEG (1200x1200)
 │   ├── ethereum-deposit.svg
 │   ├── usdt-deposit.svg
 │   └── crypto-generic.svg
